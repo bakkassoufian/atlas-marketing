@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas Marketing — Agence de marketing digital au Maroc</title>
+  <meta name="description" content="Atlas Marketing est une agence marocaine de marketing digital spécialisée en SEO, réseaux sociaux, branding, web design et publicité en ligne à Casablanca, Rabat et Marrakech." />
+  <meta name="keywords" content="marketing digital Maroc, agence marketing Casablanca, SEO Maroc, publicité en ligne, community management, branding, web design, Atlas Marketing" />
+  <meta name="author" content="Atlas Marketing" />
+  <meta name="theme-color" content="#0b2a4a" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Atlas Marketing — Agence de marketing digital au Maroc" />
+  <meta property="og:description" content="Agence marocaine de marketing digital : SEO, réseaux sociaux, branding, web design et publicité en ligne." />
+  <meta property="og:locale" content="fr_MA" />
+  <meta property="og:image" content="assets/img/og-cover.svg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Atlas Marketing — Agence de marketing digital" />
+  <meta name="twitter:description" content="SEO, social media, branding, web design au Maroc." />
+
+  <!-- Favicon (SVG inline) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='%23d96b3c'/><stop offset='1' stop-color='%230b2a4a'/></linearGradient></defs><rect width='64' height='64' rx='14' fill='url(%23g)'/><path d='M14 46 L32 18 L50 46 Z' fill='none' stroke='white' stroke-width='4' stroke-linejoin='round'/><circle cx='32' cy='40' r='3' fill='white'/></svg>" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- JSON-LD SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Atlas Marketing",
+    "image": "https://example.com/assets/img/og-cover.svg",
+    "description": "Agence marocaine de marketing digital spécialisée en SEO, réseaux sociaux, branding et publicité en ligne.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Bd Zerktouni",
+      "addressLocality": "Casablanca",
+      "addressCountry": "MA"
+    },
+    "telephone": "+212 5 22 00 00 00",
+    "url": "https://example.com",
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-logo">
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </div>
+
+  <!-- Progress bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header id="header" class="header">
+    <div class="container nav-container">
+      <a href="#accueil" class="brand" aria-label="Atlas Marketing - Accueil">
+        <svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#d96b3c" />
+              <stop offset="1" stop-color="#0b2a4a" />
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="14" fill="url(#lg)" />
+          <path d="M14 46 L32 18 L50 46 Z" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" />
+          <circle cx="32" cy="40" r="3" fill="white" />
+        </svg>
+        <span class="brand-name">Atlas<span>Marketing</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#a-propos" class="nav-link">À propos</a></li>
+          <li><a href="#realisations" class="nav-link">Réalisations</a></li>
+          <li><a href="#equipe" class="nav-link">Équipe</a></li>
+          <li><a href="#temoignages" class="nav-link">Témoignages</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Changer de thème">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" fill="currentColor"/></svg>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-cta">Devis gratuit</a>
+        <button id="menu-toggle" class="icon-btn menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section id="accueil" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Agence marocaine · Casablanca · Rabat · Marrakech
+          </span>
+          <h1 class="hero-title">
+            Propulsez votre marque <br />
+            avec le <span class="gradient-text">marketing digital</span> qui convertit.
+          </h1>
+          <p class="hero-subtitle">
+            Stratégie, création et performance : nous transformons votre présence en ligne en moteur de croissance, du SEO au social media, du branding aux campagnes publicitaires.
+          </p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">
+              Démarrer un projet
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#services" class="btn btn-ghost">Découvrir nos services</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-num" data-count="150">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Clients au Maroc</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-count="320">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Campagnes lancées</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-count="12">0</span>
+              <span class="stat-label">Années d'expertise</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-card card-float">
+            <div class="hero-card-top">
+              <span class="chip">Analytics</span>
+              <span class="chip chip-live">Live</span>
+            </div>
+            <div class="hero-chart" aria-hidden="true">
+              <svg viewBox="0 0 320 140" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="area" x1="0" x2="0" y1="0" y2="1">
+                    <stop offset="0" stop-color="#d96b3c" stop-opacity="0.5" />
+                    <stop offset="1" stop-color="#d96b3c" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <path d="M0 110 L40 90 L80 95 L120 70 L160 75 L200 50 L240 55 L280 30 L320 35 L320 140 L0 140 Z" fill="url(#area)"/>
+                <path d="M0 110 L40 90 L80 95 L120 70 L160 75 L200 50 L240 55 L280 30 L320 35" stroke="#d96b3c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="hero-card-metrics">
+              <div><span class="metric-label">Trafic organique</span><strong class="metric-value">+218%</strong></div>
+              <div><span class="metric-label">ROAS</span><strong class="metric-value">x4.6</strong></div>
+              <div><span class="metric-label">Conversions</span><strong class="metric-value">+127%</strong></div>
+            </div>
+          </div>
+
+          <div class="hero-mini card-float delay-1">
+            <div class="mini-icon">🏆</div>
+            <div>
+              <strong>Top Agency 2025</strong>
+              <span>Clutch · Maroc</span>
+            </div>
+          </div>
+
+          <div class="hero-mini hero-mini-2 card-float delay-2">
+            <div class="mini-avatars">
+              <span>SN</span><span>AM</span><span>YK</span>
+            </div>
+            <div>
+              <strong>+ 150 clients</strong>
+              <span>nous font confiance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#services" class="scroll-indicator" aria-label="Faire défiler vers les services">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Logos / Trust -->
+    <section class="trust">
+      <div class="container">
+        <p class="trust-label">Ils nous font confiance</p>
+        <div class="trust-logos" aria-hidden="true">
+          <div class="trust-track">
+            <span>MAROC TELECOM</span>
+            <span>OCP GROUP</span>
+            <span>BMCE BANK</span>
+            <span>RAM</span>
+            <span>INWI</span>
+            <span>ATTIJARIWAFA</span>
+            <span>MARJANE</span>
+            <span>LYDEC</span>
+            <!-- duplicate for infinite scroll -->
+            <span>MAROC TELECOM</span>
+            <span>OCP GROUP</span>
+            <span>BMCE BANK</span>
+            <span>RAM</span>
+            <span>INWI</span>
+            <span>ATTIJARIWAFA</span>
+            <span>MARJANE</span>
+            <span>LYDEC</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Nos services</span>
+          <h2 class="section-title">Des solutions marketing <span class="gradient-text">sur-mesure</span></h2>
+          <p class="section-desc">Une offre 360° pensée pour les entreprises marocaines : de la stratégie à l'exécution, nous couvrons tous les leviers du digital.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M11 3a8 8 0 1 1-5.66 13.66L2 20l3.34-3.34A8 8 0 0 1 11 3Zm0 2a6 6 0 1 0 4.24 10.24A6 6 0 0 0 11 5Zm10 14-5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>SEO & Référencement</h3>
+            <p>Audit technique, stratégie de contenu et netlinking pour dominer Google au Maroc et à l'international.</p>
+            <ul class="service-list">
+              <li>Audit SEO complet</li>
+              <li>Stratégie de mots-clés</li>
+              <li>SEO local & Google Maps</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H5.17L4 17.17V4Zm2 2v9h12V6H6Zm2 2h8v2H8V8Zm0 3h6v2H8v-2Z" fill="currentColor"/></svg></div>
+            <h3>Social Media & Community</h3>
+            <p>Gestion de vos réseaux sociaux, création de contenu et animation de communauté pour engager votre audience.</p>
+            <ul class="service-list">
+              <li>Instagram, TikTok, LinkedIn</li>
+              <li>Calendriers éditoriaux</li>
+              <li>Influence marketing</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5Zm-8 9 8 4 8-4m-16 5 8 4 8-4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Publicité en ligne</h3>
+            <p>Google Ads, Meta Ads, TikTok Ads : acquisition de trafic qualifié avec un ROI mesurable.</p>
+            <ul class="service-list">
+              <li>Google & YouTube Ads</li>
+              <li>Facebook & Instagram Ads</li>
+              <li>Retargeting & funnel</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 2 3 7v6c0 5 4 8.5 9 9 5-.5 9-4 9-9V7l-9-5Z" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Branding & Identité</h3>
+            <p>Création de logo, charte graphique et univers de marque pour une identité forte et mémorable.</p>
+            <ul class="service-list">
+              <li>Logo & charte graphique</li>
+              <li>Naming & storytelling</li>
+              <li>Brand book complet</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H4V4Zm4 16h8m-4-4v4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Web Design & Dev</h3>
+            <p>Sites vitrines, e-commerce et applications web performants, responsive et optimisés SEO.</p>
+            <ul class="service-list">
+              <li>Sites vitrines & landing</li>
+              <li>E-commerce Shopify/WooCommerce</li>
+              <li>Maintenance & hébergement</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Content & Vidéo</h3>
+            <p>Production de contenu vidéo, photo et éditorial pour raconter votre marque avec impact.</p>
+            <ul class="service-list">
+              <li>Vidéo corporate & reels</li>
+              <li>Shooting photo professionnel</li>
+              <li>Rédaction & copywriting</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="a-propos" class="section about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-image">
+            <div class="about-badge">
+              <strong>12+</strong><span>années d'expérience au Maroc</span>
+            </div>
+            <svg viewBox="0 0 400 400" class="about-illustration" aria-hidden="true">
+              <defs>
+                <linearGradient id="ag" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#d96b3c"/>
+                  <stop offset="1" stop-color="#0b2a4a"/>
+                </linearGradient>
+              </defs>
+              <rect x="20" y="20" width="360" height="360" rx="24" fill="url(#ag)" opacity="0.08"/>
+              <circle cx="200" cy="200" r="130" fill="url(#ag)" opacity="0.2"/>
+              <circle cx="200" cy="200" r="90" fill="url(#ag)" opacity="0.35"/>
+              <circle cx="200" cy="200" r="50" fill="url(#ag)"/>
+              <path d="M200 60 L200 140 M200 260 L200 340 M60 200 L140 200 M260 200 L340 200" stroke="url(#ag)" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+              <g fill="white" opacity="0.9">
+                <circle cx="200" cy="200" r="8"/>
+                <path d="M200 180 L200 220 M180 200 L220 200" stroke="#0b2a4a" stroke-width="3" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>À propos d'Atlas Marketing</span>
+          <h2 class="section-title">L'alliance du savoir-faire <span class="gradient-text">marocain</span> et de l'exigence internationale</h2>
+          <p>Basée à Casablanca, notre agence accompagne depuis 2013 les entreprises marocaines — startups, PME et grands groupes — dans leur transformation digitale. Notre équipe pluridisciplinaire combine stratégie, créativité et technologie pour livrer des résultats mesurables.</p>
+
+          <div class="about-features">
+            <div class="feature">
+              <div class="feature-icon">📈</div>
+              <div>
+                <h4>Approche data-driven</h4>
+                <p>Des décisions basées sur la donnée, pas sur l'intuition.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🎯</div>
+              <div>
+                <h4>Expertise locale</h4>
+                <p>Nous connaissons le marché et le consommateur marocain.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">⚡</div>
+              <div>
+                <h4>Livraison rapide</h4>
+                <p>Méthodologie agile, délais respectés, communication fluide.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🤝</div>
+              <div>
+                <h4>Partenariat long terme</h4>
+                <p>+90% de nos clients renouvellent chaque année.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">Travaillons ensemble</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Processus -->
+    <section class="section process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Notre méthode</span>
+          <h2 class="section-title">Un processus éprouvé en <span class="gradient-text">4 étapes</span></h2>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step reveal">
+            <div class="process-num">01</div>
+            <h3>Audit & écoute</h3>
+            <p>Analyse de votre marque, marché et concurrence. Nous comprenons vos objectifs avant de proposer.</p>
+          </div>
+          <div class="process-step reveal">
+            <div class="process-num">02</div>
+            <h3>Stratégie</h3>
+            <p>Élaboration d'un plan d'action sur-mesure avec KPIs clairs et budget maîtrisé.</p>
+          </div>
+          <div class="process-step reveal">
+            <div class="process-num">03</div>
+            <h3>Exécution</h3>
+            <p>Création, lancement et pilotage des campagnes par nos experts dédiés.</p>
+          </div>
+          <div class="process-step reveal">
+            <div class="process-num">04</div>
+            <h3>Analyse & optimisation</h3>
+            <p>Reporting transparent et itérations continues pour maximiser le ROI.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Réalisations -->
+    <section id="realisations" class="section portfolio">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Nos réalisations</span>
+          <h2 class="section-title">Des projets qui <span class="gradient-text">transforment</span></h2>
+          <p class="section-desc">Un aperçu de nos dernières missions pour des marques marocaines ambitieuses.</p>
+        </div>
+
+        <div class="portfolio-filters reveal">
+          <button class="filter-btn active" data-filter="all">Tout</button>
+          <button class="filter-btn" data-filter="seo">SEO</button>
+          <button class="filter-btn" data-filter="social">Social Media</button>
+          <button class="filter-btn" data-filter="branding">Branding</button>
+          <button class="filter-btn" data-filter="web">Web Design</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="portfolio-card reveal" data-category="seo">
+            <div class="portfolio-thumb portfolio-thumb-1">
+              <span class="portfolio-tag">SEO</span>
+            </div>
+            <div class="portfolio-body">
+              <h3>Riad Majorelle — SEO</h3>
+              <p>+280% de trafic organique en 9 mois pour un riad de luxe à Marrakech.</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card reveal" data-category="social">
+            <div class="portfolio-thumb portfolio-thumb-2">
+              <span class="portfolio-tag">Social</span>
+            </div>
+            <div class="portfolio-body">
+              <h3>Café Hassan — Community</h3>
+              <p>De 2k à 85k followers Instagram pour une enseigne de restauration.</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card reveal" data-category="branding">
+            <div class="portfolio-thumb portfolio-thumb-3">
+              <span class="portfolio-tag">Branding</span>
+            </div>
+            <div class="portfolio-body">
+              <h3>Amazigh Cosmetics</h3>
+              <p>Création complète de l'identité de marque d'une startup beauté.</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card reveal" data-category="web">
+            <div class="portfolio-thumb portfolio-thumb-4">
+              <span class="portfolio-tag">Web</span>
+            </div>
+            <div class="portfolio-body">
+              <h3>Sahara Tours</h3>
+              <p>Site e-commerce multilingue pour une agence de voyages.</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card reveal" data-category="seo">
+            <div class="portfolio-thumb portfolio-thumb-5">
+              <span class="portfolio-tag">SEO</span>
+            </div>
+            <div class="portfolio-body">
+              <h3>Atlas Immobilier</h3>
+              <p>Top 3 Google sur 120+ requêtes immobilières à Casablanca.</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card reveal" data-category="social">
+            <div class="portfolio-thumb portfolio-thumb-6">
+              <span class="portfolio-tag">Social</span>
+            </div>
+            <div class="portfolio-body">
+              <h3>Medina Fashion</h3>
+              <p>Campagne influence avec un ROAS de 6,2 sur TikTok.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Équipe -->
+    <section id="equipe" class="section team">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Notre équipe</span>
+          <h2 class="section-title">Des <span class="gradient-text">experts passionnés</span> à votre service</h2>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card reveal">
+            <div class="team-avatar team-avatar-1">YK</div>
+            <h3>Youssef El Khattabi</h3>
+            <span class="team-role">Directeur général</span>
+            <p>15 ans d'expérience en stratégie digitale, ex-Publicis.</p>
+            <div class="team-social">
+              <a href="#" aria-label="LinkedIn">in</a>
+              <a href="#" aria-label="Twitter">X</a>
+            </div>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-avatar team-avatar-2">SN</div>
+            <h3>Salma Naciri</h3>
+            <span class="team-role">Head of SEO</span>
+            <p>Experte SEO certifiée Google, spécialiste du marché marocain.</p>
+            <div class="team-social">
+              <a href="#" aria-label="LinkedIn">in</a>
+              <a href="#" aria-label="Twitter">X</a>
+            </div>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-avatar team-avatar-3">AM</div>
+            <h3>Amine Bennani</h3>
+            <span class="team-role">Directeur créatif</span>
+            <p>Designer primé, passionné par l'art et la culture marocaine.</p>
+            <div class="team-social">
+              <a href="#" aria-label="LinkedIn">in</a>
+              <a href="#" aria-label="Behance">Be</a>
+            </div>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-avatar team-avatar-4">LR</div>
+            <h3>Laila Raji</h3>
+            <span class="team-role">Social Media Manager</span>
+            <p>Spécialiste Instagram & TikTok, +50 marques gérées.</p>
+            <div class="team-social">
+              <a href="#" aria-label="Instagram">Ig</a>
+              <a href="#" aria-label="LinkedIn">in</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section id="temoignages" class="section testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Témoignages</span>
+          <h2 class="section-title">Ce que nos clients <span class="gradient-text">disent de nous</span></h2>
+        </div>
+
+        <div class="testimonials-slider reveal">
+          <button class="slider-btn prev" id="prevTestimonial" aria-label="Précédent">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="testimonials-track" id="testimonialsTrack">
+            <div class="testimonial">
+              <div class="testimonial-stars">★★★★★</div>
+              <blockquote>« Atlas Marketing a totalement transformé notre présence en ligne. En 6 mois, nous avons triplé nos ventes e-commerce. Une équipe à l'écoute, créative et ultra professionnelle. »</blockquote>
+              <div class="testimonial-author">
+                <div class="team-avatar team-avatar-1">FB</div>
+                <div>
+                  <strong>Fatima Benjelloun</strong>
+                  <span>CEO · Medina Fashion</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial">
+              <div class="testimonial-stars">★★★★★</div>
+              <blockquote>« Leur expertise SEO est remarquable. Nous sommes passés de la 5ème page à la position 1 sur nos mots-clés stratégiques. Un véritable partenaire de croissance. »</blockquote>
+              <div class="testimonial-author">
+                <div class="team-avatar team-avatar-2">KA</div>
+                <div>
+                  <strong>Karim Alaoui</strong>
+                  <span>Directeur · Atlas Immobilier</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial">
+              <div class="testimonial-stars">★★★★★</div>
+              <blockquote>« Une agence qui comprend vraiment le marché marocain. Le branding qu'ils ont créé pour notre marque reflète parfaitement notre ADN. Nous recommandons vivement. »</blockquote>
+              <div class="testimonial-author">
+                <div class="team-avatar team-avatar-3">NT</div>
+                <div>
+                  <strong>Nadia Tazi</strong>
+                  <span>Fondatrice · Amazigh Cosmetics</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="slider-btn next" id="nextTestimonial" aria-label="Suivant">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="slider-dots" id="testimonialsDots"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq">
+      <div class="container faq-container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Questions fréquentes</span>
+          <h2 class="section-title">Vous avez des <span class="gradient-text">questions ?</span></h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>Combien coûte une prestation chez Atlas Marketing ?</summary>
+            <p>Nos tarifs varient selon la complexité du projet. Nous proposons des forfaits mensuels à partir de 5 000 MAD/mois pour le community management, et des devis personnalisés pour les projets SEO, web et branding.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Combien de temps avant de voir des résultats SEO ?</summary>
+            <p>Le SEO est un investissement long terme. Les premiers résultats apparaissent généralement entre 3 et 6 mois, avec une montée en puissance progressive. Nous fournissons un reporting mensuel détaillé.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Travaillez-vous avec des clients hors du Maroc ?</summary>
+            <p>Absolument. Nous accompagnons des marques en France, en Europe, en Afrique et au Moyen-Orient, tout en gardant notre expertise et notre ancrage marocain.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Proposez-vous des contrats à court terme ?</summary>
+            <p>Oui, nous offrons des missions ponctuelles (audit, refonte, campagne one-shot) ainsi que des accompagnements mensuels pour les clients souhaitant une relation long terme.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Comment se déroule le premier rendez-vous ?</summary>
+            <p>Un premier échange gratuit (visio ou en présentiel à Casablanca) de 30 à 45 minutes pour comprendre vos objectifs. Nous revenons ensuite avec une proposition chiffrée sous 72h.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-section">
+      <div class="container cta-box reveal">
+        <h2>Prêt à propulser votre marque ?</h2>
+        <p>Parlons de votre projet autour d'un thé à la menthe. La première consultation est toujours offerte.</p>
+        <a href="#contact" class="btn btn-white">Demander un devis gratuit
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Contact</span>
+          <h2 class="section-title">Parlons de votre <span class="gradient-text">projet</span></h2>
+          <p>Remplissez le formulaire ou contactez-nous directement. Notre équipe vous répond sous 24h.</p>
+
+          <ul class="contact-list">
+            <li>
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>Adresse</strong>
+                <span>123 Bd Zerktouni, Casablanca 20000, Maroc</span>
+              </div>
+            </li>
+            <li>
+              <div class="contact-icon">📞</div>
+              <div>
+                <strong>Téléphone</strong>
+                <a href="tel:+212522000000">+212 5 22 00 00 00</a>
+              </div>
+            </li>
+            <li>
+              <div class="contact-icon">✉️</div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:contact@atlasmarketing.ma">contact@atlasmarketing.ma</a>
+              </div>
+            </li>
+            <li>
+              <div class="contact-icon">🕐</div>
+              <div>
+                <strong>Horaires</strong>
+                <span>Lun - Ven : 9h - 18h</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="contact-socials">
+            <a href="#" aria-label="Facebook" class="social-link">Fb</a>
+            <a href="#" aria-label="Instagram" class="social-link">Ig</a>
+            <a href="#" aria-label="LinkedIn" class="social-link">in</a>
+            <a href="#" aria-label="Twitter" class="social-link">X</a>
+            <a href="#" aria-label="YouTube" class="social-link">Yt</a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Nom complet *</label>
+              <input type="text" id="name" name="name" required autocomplete="name" />
+              <span class="error-message" data-for="name"></span>
+            </div>
+            <div class="form-field">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required autocomplete="email" />
+              <span class="error-message" data-for="email"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="phone">Téléphone</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" />
+            </div>
+            <div class="form-field">
+              <label for="service">Service souhaité</label>
+              <select id="service" name="service">
+                <option value="">Sélectionner...</option>
+                <option value="seo">SEO & Référencement</option>
+                <option value="social">Social Media</option>
+                <option value="ads">Publicité en ligne</option>
+                <option value="branding">Branding</option>
+                <option value="web">Web Design</option>
+                <option value="content">Content & Vidéo</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="message">Votre message *</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <span class="error-message" data-for="message"></span>
+          </div>
+          <div class="form-field checkbox-field">
+            <label>
+              <input type="checkbox" id="rgpd" required />
+              <span>J'accepte que mes données soient utilisées pour me recontacter. *</span>
+            </label>
+            <span class="error-message" data-for="rgpd"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            Envoyer le message
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="m22 2-7 20-4-9-9-4Zm0 0L11 13" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess" hidden>
+            <strong>Merci !</strong> Votre message a bien été envoyé. Nous vous recontactons sous 24h.
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#accueil" class="brand">
+          <svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="url(#lg)" />
+            <path d="M14 46 L32 18 L50 46 Z" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" />
+            <circle cx="32" cy="40" r="3" fill="white" />
+          </svg>
+          <span class="brand-name">Atlas<span>Marketing</span></span>
+        </a>
+        <p class="footer-tagline">Agence marocaine de marketing digital. Nous faisons grandir les marques, du Maroc au monde.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">SEO & Référencement</a></li>
+          <li><a href="#services">Social Media</a></li>
+          <li><a href="#services">Publicité en ligne</a></li>
+          <li><a href="#services">Branding</a></li>
+          <li><a href="#services">Web Design</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="#a-propos">À propos</a></li>
+          <li><a href="#equipe">Équipe</a></li>
+          <li><a href="#realisations">Réalisations</a></li>
+          <li><a href="#temoignages">Témoignages</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p>Recevez nos conseils marketing chaque mois.</p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <input type="email" placeholder="Votre email" required aria-label="Email" />
+          <button type="submit" aria-label="S'abonner">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+        <small class="newsletter-msg" id="newsletterMsg"></small>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span id="year"></span> Atlas Marketing. Tous droits réservés.</p>
+        <div class="footer-links">
+          <a href="#">Mentions légales</a>
+          <a href="#">Politique de confidentialité</a>
+          <a href="#">CGV</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top" aria-label="Retour en haut">
+    <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- WhatsApp float -->
+  <a href="https://wa.me/212522000000" class="whatsapp-float" aria-label="Contacter sur WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M20.52 3.48A11.77 11.77 0 0 0 12 0C5.37 0 0 5.37 0 12a11.94 11.94 0 0 0 1.64 6L0 24l6.2-1.63A12 12 0 0 0 12 24c6.63 0 12-5.37 12-12 0-3.2-1.25-6.21-3.48-8.52ZM12 21.82a9.8 9.8 0 0 1-5-1.37l-.36-.22-3.68.97.98-3.58-.24-.37A9.83 9.83 0 1 1 21.82 12 9.84 9.84 0 0 1 12 21.82Zm5.37-7.36c-.29-.15-1.73-.86-2-.96s-.46-.15-.66.14-.76.96-.93 1.15-.34.22-.63.07a8 8 0 0 1-2.37-1.46 9 9 0 0 1-1.64-2.04c-.17-.3 0-.45.13-.6s.29-.34.44-.51a2 2 0 0 0 .3-.5.55.55 0 0 0 0-.52c-.07-.15-.66-1.59-.9-2.18s-.48-.49-.66-.5h-.57a1.09 1.09 0 0 0-.79.37 3.3 3.3 0 0 0-1.04 2.47 5.73 5.73 0 0 0 1.21 3.07 13.12 13.12 0 0 0 5.04 4.45 17 17 0 0 0 1.68.62 4 4 0 0 0 1.85.12 3 3 0 0 0 2-1.4 2.5 2.5 0 0 0 .17-1.4c-.07-.13-.26-.2-.56-.35Z"/></svg>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
